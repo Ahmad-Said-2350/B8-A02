@@ -4,9 +4,9 @@ Event & ticket booking backend built with **Node.js, TypeScript, Express 5 and P
 
 ##  Links
 
-- **Live URL:** <https://your-app.onrender.com>
-- **GitHub:** <https://github.com/Ahmad-Said-2350/eventhive-api>
-- **Interview Video:** <https://drive.google.com/...>
+- **Live URL:** <https://b8-a02.vercel.app/>
+- **GitHub:** <https://github.com/Ahmad-Said-2350/B8-A02>
+- **Interview Video:** <https://drive.google.com/file/d/1plPbSLvMvr2fCUdbQewj5vFfJ1KKGor_/view?usp=sharing>
 
 ##  Tech Stack
 
@@ -106,4 +106,5 @@ Tables: `users`, `events`, `bookings`, with `CHECK`, `UNIQUE`, `NOT NULL` and fo
 
 ##  Interview Video
 
-<https://drive.google.com/...>
+<https://drive.google.com/file/d/1plPbSLvMvr2fCUdbQewj5vFfJ1KKGor_/view?usp=sharing>
+
