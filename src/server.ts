@@ -1,11 +1,13 @@
-import express from "express";
+import app from "./app.js";
+import { env } from "./config/env.js";
+import { initDatabase } from "./config/db.js";
 
-const app = express();
+const main = async () => {
+await initDatabase();
 
-app.get("/", (_req, res) => {
-res.json({ message: "EventHive API running" });
+app.listen(env.port, () => {
+    console.log(`Server running on port ${env.port}`);
 });
+};
 
-app.listen(5000, () => {
-console.log("Server running on port 5000");
-});
+main();
